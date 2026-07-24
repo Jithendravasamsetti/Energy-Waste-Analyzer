@@ -1,0 +1,12 @@
+Equipment,Power_Watts,Usage_Hours,Energy_Wh
+Computer,100,5,500
+Computer,100,6,600
+Computer,100,7,700
+Fan,75,8,600
+Fan,75,6,450
+Light,40,10,400
+Light,40,8,320
+AC,1500,4,6000
+AC,1500,5,7500
+Projector,300,3,900
+Projector,300,4,1200
